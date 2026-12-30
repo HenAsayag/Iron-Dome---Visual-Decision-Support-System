@@ -5,8 +5,8 @@ body {
     background-size: cover;
     background-blend-mode: overlay;
     color: #ffffff;
-    direction: rtl;
-    text-align: right;
+    direction: ltr;
+    text-align: left;
     min-height: 100vh;
     position: relative;
 }
